@@ -1,8 +1,5 @@
 # SWE402 Game Feel Submission
 
-## Student
-Name and student ID:
-
 ## Run
 Unity version: 6000.6.0f1 (starter targets 6000.3.2f1)
 
